@@ -1,0 +1,28 @@
+# Node
+node_modules/
+.next/
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# OS
+.DS_Store
+
+# Model files (if any)
+*.pt
+*.pth
+*.h5
+
+# Dataset (if added later)
+data/
+dataset/
+datasets/
